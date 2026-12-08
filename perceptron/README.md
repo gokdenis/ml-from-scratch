@@ -32,8 +32,8 @@ The [Iris dataset](https://archive.ics.uci.edu/dataset/53/iris) contains 150 sam
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/iris-perceptron-classifier
-cd iris-perceptron-classifier
+git clone https://github.com/gokdenis/ml-from-scratch
+cd ml-from-scratch/perceptron
 
 # Run (no dependencies needed — uses only Python standard library)
 python main.py

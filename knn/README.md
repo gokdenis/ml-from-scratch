@@ -33,8 +33,8 @@ Each sample has 4 numeric attributes: sepal length, sepal width, petal length, p
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/iris-knn-classifier
-cd iris-knn-classifier
+git clone https://github.com/gokdenis/ml-from-scratch
+cd ml-from-scratch/knn
 
 # Run (no dependencies needed — uses only Python standard library)
 python main.py
